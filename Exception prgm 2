@@ -1,0 +1,27 @@
+package com.jspider.exceptionhandling;
+
+import java.util.InputMismatchException;
+import java.util.Scanner;
+
+
+public class program1 {
+	public static void main(String [] args) {
+		
+		Scanner scn=new Scanner(System.in);
+		System.out.println("Enter The Value :");
+	
+	try {
+		int val=scn.nextInt();
+		System.out.println("value :"+ val);
+	}
+	catch(InputMismatchException e) {
+		System.out.println("invalid value");
+		
+	}
+	finally {
+		scn.close();
+		System.out.println("finally closed");
+	}
+
+	}
+}
